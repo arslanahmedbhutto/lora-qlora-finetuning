@@ -14,8 +14,6 @@ from peft_study import ROOT
 from peft_study.data import LABELS
 from peft_study.experiments import BASE_MODEL
 
-import utils.transport
-import utils.session
 DEFAULT_ADAPTER = "lora_r8_qv"
 
 
